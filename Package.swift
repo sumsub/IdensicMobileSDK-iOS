@@ -3,12 +3,12 @@
 
 import PackageDescription
 
-let version = Version("1.47.1")
+let version = Version("1.48.0")
 
 let gitUrl = "https://maven.sumsub.com/repository/releases/IdensicMobileSDK-iOS/\(version)"
 
 enum checksums {
-    static let msdk = "d62dc2a48cda130cc355fe2bbc84943cd5edaa0796806269b2010eafc75eb53b"
+    static let msdk = "899471444941a762c3d7084bf064974103ea289245b64feb729c45ef72d4e3d3"
 }
 
 let package = Package(
